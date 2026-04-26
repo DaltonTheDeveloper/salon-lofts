@@ -1,0 +1,32 @@
+{
+  "name": "Salon Lofts",
+  "tagline": "Your St. Louis home for beautiful hair and great conversation",
+  "about": "Welcome to Salon Lofts, your neighborhood spot for all things hair right here in St. Louis! We're a cozy, friendly salon dedicated to making you look and feel your absolute best. Forget the stuffy corporate vibe; we're all about personalized service, local charm, and creating styles you'll love. Come on in, relax, and let our talented stylists work their magic. We can't wait to see you!",
+  "services": [
+    {
+      "name": "Haircuts and Styling",
+      "description": "Expert cuts tailored to your style, from trendy trims to classic looks. We finish with a professional style that lasts."
+    },
+    {
+      "name": "Vibrant Hair Color",
+      "description": "Discover your perfect shade with our custom coloring services. We offer everything from subtle highlights to bold, all-over transformations."
+    },
+    {
+      "name": "Deep Conditioning Treatments",
+      "description": "Revitalize dry or damaged hair with our nourishing treatments. Leave our salon with softer, healthier, and more manageable locks."
+    }
+  ],
+  "phone": "",
+  "address": "",
+  "city": "St. Louis",
+  "state": "MO",
+  "zip": "",
+  "rating": null,
+  "review_count": 0,
+  "colors": {
+    "primary": "#96e853",
+    "accent": "#219821"
+  },
+  "recommended_domain": "salonlofts.us",
+  "template": "bold"
+}
